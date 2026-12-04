@@ -36,7 +36,6 @@ My work sits where business meets engineering. I find the manual process, the mi
 | 🏢 Enterprise platform (MIS 360) | **Used company-wide** · web, iOS and Android |
 | ⏱ First commit → company-wide production | **Under 4 months** |
 | 🛒 Shopify ecommerce | **Launched and grown into a real sales channel** |
-| 📊 Paid-media efficiency | **+40%** |
 | 🔗 CRM linked to ERP | **HubSpot deals matched to SAP customers**, so the pipeline can be followed through to the invoice |
 | 🪟 Published desktop app | **PixelFriend on the Microsoft Store** |
 
