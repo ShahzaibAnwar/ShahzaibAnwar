@@ -50,14 +50,13 @@ My work sits where business meets engineering. I find the manual process, the mi
 - **Data in:** SAP Business One (HANA → PostgreSQL), HubSpot (deals, tickets, live webhook), Shopify, Google Ads, Meta Ads, Google Reviews, store footfall counters, Microsoft Exchange
 - **Mobile:** Android app on Google Play; iOS app via private App Store distribution
 - **Modules:**
-  - 📊 **CEO Command Center** and a **live SAP Dashboard** with drill-down to source documents: orders, receipts, receivables, payables, stock and WIP, compared with last year and plan
-  - 💼 **Opportunity Center, Sales Planning and Sales Desk:** pipeline, the open quotation book, plan vs actual for each salesperson
+  - 📊 **Board and Leadership Dashboard** on live SAP data for directors and department heads, with drill-down to source documents: orders, receipts, receivables, payables, stock and WIP, compared with last year and plan
+  - 💼 **Opportunity Center and Sales Planning:** the HubSpot pipeline, the open quotation book, and sales by salesperson and showroom
   - 🏗 **Site Activity Command Center:** every SAP site stage from measurement to installation, with configurable SLAs
   - 🛒 **Ecommerce Command Center**, Digital Marketing and a Google Ads billing ledger
   - 🎧 **Customer Support:** HubSpot tickets, SAP service calls, Google Reviews, showroom analytics
   - 🗂 **Workflows:** Request Desk (ITSM), Meetings with AI minutes, Fleet, NCR Quality, Legal, Tasks and Projects, Creative Requests, Visitors
   - 🧭 **Organogram-driven approvals** that follow the company's reporting lines, with escalation, SLAs and audit trails
-  - 📦 **Demand forecasting pilot:** statistical models with an AI overlay, scored against the planners' own figures
   - 🔐 SAP portal single sign-on, 2FA, least-privilege access, usage and adoption reporting
 
 ### 💬 In build: Interwood 360 omnichannel
@@ -154,7 +153,6 @@ A Claude skill that runs a faceless explainer reel from idea to upload: research
 ## 🔭 What I'm Building Next
 
 - 💬 Rolling out **Interwood 360**, the omnichannel inbox with AI agent assist
-- 📦 Taking **demand forecasting** from pilot to production, from forecast to replenishment
 - 🧠 AI assistants grounded in company data (SAP, CRM, tasks and meetings)
 - 🪟 More small, polished, privacy-first Windows tools
 
